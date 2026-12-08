@@ -89,12 +89,12 @@ I am on the 2026-27 academic job market.
 </div>
 
 <div class="paper">
-  <h3>The Fundamental Need for Shelter: Evidence from the World's Largest Home Reconstruction Program</h3>
+  <h3>The Fundamental Need for Shelter</h3>
   <p class="coauthors">with <a href="https://amenjalal.com">Amen Jalal</a> and <a href="https://canishknaik.github.io">Canishk Naik</a></p>
   <div class="actions">
     <details>
       <summary>Abstract</summary>
-      <div class="content">Psychologists have long argued that human needs are met in order of priority: until basic needs such as shelter are secured, attention and effort remain focused on them, delaying higher-order pursuits. This idea has implications for a range of economic outcomes — shaping, for instance, how much background risk a household bears and, thus, how willing it is to make high-risk, high-reward investments in the future. Despite its influence, the idea that needs follow a hierarchy has rarely been tested using credible causal evidence on economic behaviour. We provide such a test using the reconstruction of flood-destroyed homes in Sindh, Pakistan. Exploiting staggered disbursements of home-reconstruction grants, we compare otherwise-similar households that received funding just before and just after a program expansion. Combining administrative records with a survey of 6,000 households, we estimate the effects of home security on risk-taking, migration, health, schooling, and productive investment.</div>
+      <div class="content">Large transfers can lift households out of poverty. One of the most foundational assets a person will own in their life is a house. However, there is surprisingly little evidence on the effects of having a complete home to live in. We study this question in the context of the Government of Sindh's home reconstruction program, the largest of its kind in the world. This program rebuilds homes destroyed by Pakistan's 2022 floods which were the worst in the country's history. We use administrative records (N = 2 million) on damage assessments and home-reconstruction grant disbursements and exploit the staggered rollout of the program as an instrument for a home. Otherwise-similar households that received payments just before a pause in donor funding are 30% more likely to have a complete house than those paid just after. We then measure outcomes by running a targeted survey (N = 6,000) of these households based on the staggered rollout instrument. What does a home give you? We estimate effects of housing on mental health, female employment, schooling, risk-taking, and productive investment.</div>
     </details>
     <details>
       <summary>Funders and partners</summary>
